@@ -1,5 +1,21 @@
 [
   {
+    "title": "A noise-corrected metric for evaluating spatial transcriptomics predicted from histology",
+    "authors": "Jia-Rui Ouyang, Yi-Hang Gao, Cheng Jin, Yi-Hui Wang, Ying-Xue Xu, Li Liang, Feng-Tao Zhou, Zhi-Yuan Cai, and Hao Chen",
+    "venue": "bioRxiv",
+    "year": 2026,
+    "link": "https://doi.org/10.64898/2026.11.24.768840",
+    "date": "2026-11-24"
+  },
+  {
+    "title": "Virtual spatial transcriptomics links kidney histopathology to disease-associated molecular programs",
+    "authors": "Kalin Nonchev, Yunsu Jang, Stellor Nlandu Khodo, Viktor Hendrik Koelzer, Gunnar Rätsch, and Matthias B. Moor",
+    "venue": "medRxiv",
+    "year": 2026,
+    "link": "https://doi.org/10.64898/2026.11.17.26368273",
+    "date": "2026-11-19"
+  },
+  {
     "title": "Multimodal cell foundation models require synergistic integration beyond alignment",
     "authors": "Till Richter, Eric Zimmermann, James Hall, Fabian Joachim Theis, Srivatsan Raghavan, Peter S. Winter, Ava P. Amini, and Lorin A. Crawford",
     "venue": "Nature Machine Intelligence",
@@ -62,6 +78,14 @@
     "year": 2026,
     "link": "https://doi.org/10.64898/2026.09.25.754484",
     "date": "2026-10-01"
+  },
+  {
+    "title": "Transitive Representation Learning Enhances Histopathology Annotation",
+    "authors": "Moritz Schaefer, Zoe Piran, Nils Philipp Walter, Animesh Awasthi, Christoph Bock, J. Leskovec, and Zinaida Good",
+    "venue": "International Conference on Machine Learning",
+    "year": 2026,
+    "link": "https://www.semanticscholar.org/paper/7a1809700fe582d9229f4926d9749a8ddbd8c17f",
+    "date": "2026-09-29"
   },
   {
     "title": "Towards Scalable Context-Aware Single-Cell Spatial Transcriptomics Prediction from Histology Images",
@@ -208,9 +232,25 @@
     "date": "2026-02-15"
   },
   {
+    "title": "GenST: A Generative Cross-Modal Model for Predicting Spatial Transcriptomics from Histology Images",
+    "authors": "Ruby Wood, Yang Hu, Jens Rittscher, and Bin Li",
+    "venue": "Proceedings of Machine Learning Research",
+    "year": 2026,
+    "link": "https://openalex.org/W7238654119",
+    "date": "2026-01-27"
+  },
+  {
+    "title": "From Gene Expression to Tissue Morphology: Can Generative Models Uncover the Link?",
+    "authors": "Frederieke Lohmann, Alberto Valdeolivas, and Jelica Vasiljević",
+    "venue": "Proceedings of Machine Learning Research",
+    "year": 2026,
+    "link": "https://openalex.org/W7238607704",
+    "date": "2026-01-27"
+  },
+  {
     "title": "Predicting spatial transcriptomics from histology images: Progress, challenges, and directions",
     "authors": "Kexin Xu, Hashem Koohy, and Agne Antanaviciute",
-    "venue": "",
+    "venue": "EXO - Beyond the Cell",
     "year": 2026,
     "link": "https://doi.org/10.70401/exo.2026.0020",
     "date": "2026-01-01"
@@ -262,13 +302,5 @@
     "year": 2025,
     "link": "https://doi.org/10.1101/2025.06.11.658673",
     "date": "2025-06-17"
-  },
-  {
-    "title": "Transitive Representation Learning Enhances Histopathology Annotation",
-    "authors": "Moritz Schaefer, Zoe Piran, Nils Philipp Walter, Animesh Awasthi, Christoph Bock, J. Leskovec, and Zinaida Good",
-    "venue": "",
-    "year": "",
-    "link": "https://www.semanticscholar.org/paper/7a1809700fe582d9229f4926d9749a8ddbd8c17f",
-    "date": ""
   }
 ]
