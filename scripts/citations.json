@@ -1,5 +1,13 @@
 [
   {
+    "title": "MMDA-BCST: Micro-Scale Searching Multi-Agent Data Augmentation for Biologically Consistent Spatial Transcriptomics Prediction",
+    "authors": "Fang-Qing Liu, Ling-Shuang Tang, Ying-Rui Chen, Zi-Yu Ning, Chen-Yi Xie, Qing-Ling Zhang, Bao-Xiong Zhuang, and Han Huang",
+    "venue": "arXiv",
+    "year": 2026,
+    "link": "https://doi.org/10.48550/arxiv.2611.39556",
+    "date": "2026-11-29"
+  },
+  {
     "title": "A noise-corrected metric for evaluating spatial transcriptomics predicted from histology",
     "authors": "Jia-Rui Ouyang, Yi-Hang Gao, Cheng Jin, Yi-Hui Wang, Ying-Xue Xu, Li Liang, Feng-Tao Zhou, Zhi-Yuan Cai, and Hao Chen",
     "venue": "bioRxiv",
