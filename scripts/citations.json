@@ -1,5 +1,13 @@
 [
   {
+    "title": "HERO-ST: structure-conditioned spatial propagation for histology-based prediction of spatial gene expression",
+    "authors": "Xiang Chen, Xiaoyu Liu, Zhiyi Xie, and Min Li",
+    "venue": "bioRxiv",
+    "year": 2026,
+    "link": "https://doi.org/10.64898/2026.12.08.772224",
+    "date": "2026-12-10"
+  },
+  {
     "title": "MMDA-BCST: Micro-Scale Searching Multi-Agent Data Augmentation for Biologically Consistent Spatial Transcriptomics Prediction",
     "authors": "Fang-Qing Liu, Ling-Shuang Tang, Ying-Rui Chen, Zi-Yu Ning, Chen-Yi Xie, Qing-Ling Zhang, Bao-Xiong Zhuang, and Han Huang",
     "venue": "arXiv",
